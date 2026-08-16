@@ -1,0 +1,59 @@
+version: 2
+
+project_name: graph
+
+before:
+  hooks:
+    - go mod tidy
+
+builds:
+  - id: graph
+    main: ./cmd/graph
+    binary: graph
+    env:
+      - CGO_ENABLED=0
+    ldflags:
+      - -s -w -X github.com/ser356/graph/internal/version.Version={{.Version}}
+    goos:
+      - linux
+      - darwin
+      - windows
+    goarch:
+      - amd64
+      - arm64
+    ignore:
+      - goos: windows
+        goarch: arm64
+
+archives:
+  - id: graph
+    formats: [tar.gz]
+    format_overrides:
+      - goos: windows
+        formats: [zip]
+    files:
+      - README.md
+      - LICENSE*
+      - assets/**/*
+
+checksum:
+  name_template: "checksums.txt"
+
+changelog:
+  sort: asc
+  filters:
+    exclude:
+      - "^docs:"
+      - "^test:"
+      - "^chore:"
+
+brews:
+  - name: graph
+    repository:
+      owner: ser356
+      name: homebrew-tap
+    homepage: https://github.com/ser356/graph
+    description: Motor de workflow por grafos sobre ADK Go, expuesto por MCP.
+    license: MIT
+    test: |
+      system "#{bin}/graph --version"

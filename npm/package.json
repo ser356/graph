@@ -1,0 +1,24 @@
+{
+  "name": "@ser356/graph",
+  "version": "0.1.0",
+  "description": "Motor de workflow por grafos sobre ADK Go, expuesto por MCP.",
+  "bin": {
+    "graph": "./bin/graph.js"
+  },
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "files": [
+    "install.js",
+    "bin/graph.js",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ser356/graph.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
