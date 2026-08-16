@@ -7,17 +7,21 @@ Binario único, instalable con `go install github.com/ser356/graph/cmd/graph@lat
 ## CLI
 
 ```
-graph init [dir]        genera workflow.yaml + SKILL.md + entrada MCP
-graph init --dry-run    lista los ficheros que tocaría, sin escribir
+graph init [dir] [--dry-run] [--force]
+                        genera .graph/workflow.yaml, .github/skills/graph-workflow/SKILL.md,
+                        fusiona la entrada `servers.graph` en .vscode/mcp.json y añade
+                        .graph/sessions.db a .gitignore. --dry-run lista sin escribir;
+                        --force sobreescribe workflow.yaml existente.
 graph check [dir]       sale con código 1 si el grafo derivó del repo
-graph mcp [dir]         arranca el servidor MCP sobre ese repo
-graph validate [dir]    valida el YAML y dibuja el grafo en texto
-graph --version
+graph mcp [dir]         arranca el servidor MCP stdio sobre ese repo
+graph validate [dir]    compila .graph/workflow.yaml e imprime nodes/edges/attempts
+graph --version         (también: graph -v, graph version)
 ```
 
 ## Formato del grafo
 
-Ver `assets/workflow.default.yaml`.
+Ver `assets/workflow.default.yaml`. El fichero se ubica en `.graph/workflow.yaml`
+del repo destino.
 
 ## Diseño
 
