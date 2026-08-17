@@ -105,9 +105,9 @@ func buildNode(name string, spec NodeSpec, maxAttempts int) (workflow.Node, erro
 
 	case "shell":
 		// Empty command is intentionally allowed at compile time: init
-		// writes verify with an empty command + TODO when detect can't
-		// infer one, and we want `graph validate` to still accept that
-		// file. The runtime shell function fails cleanly if it fires.
+		// leaves verify with an empty command when detect can't infer
+		// one, and we want `graph validate` to still accept that file.
+		// The runtime shell function fails cleanly if it fires.
 		timeout := time.Duration(0)
 		if spec.Timeout != "" {
 			d, err := time.ParseDuration(spec.Timeout)

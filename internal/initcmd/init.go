@@ -70,6 +70,9 @@ func Run(opts Options) ([]Action, error) {
 	if err != nil {
 		return nil, err
 	}
+	if err := ensureVerifyToolInstalled(opts.Dir, facts, opts.Stderr); err != nil {
+		return nil, err
+	}
 	wfBody := fillWorkflowTemplate(defaultWorkflow, facts)
 	actions = append(actions, planFile(wfPath, wfBody, opts.Force, false))
 
@@ -110,6 +113,41 @@ func ensureBinaryOnPath() error {
 			"or add the built binary to $PATH before invoking `graph mcp` from mcp.json")
 	}
 	return nil
+}
+
+// ensureVerifyToolInstalled aborts init when the tool the detected
+// verify command will invoke (dotnet, go, cargo, ...) is not on PATH.
+// We prefer failing loud over writing a workflow that would fail at
+// runtime; the user installs the tool and re-runs `graph init`.
+func ensureVerifyToolInstalled(dir string, facts *detect.Facts, stderr io.Writer) error {
+	if facts == nil || facts.TestCommand == "" {
+		return nil
+	}
+	bin := detect.RequiredBinary(facts.TestCommand)
+	if bin == "" {
+		return nil
+	}
+	// Wrappers like ./mvnw or ./gradlew live in the repo, not on PATH.
+	if strings.HasPrefix(bin, "./") {
+		wrapper := filepath.Join(dir, bin[2:])
+		fi, err := os.Stat(wrapper)
+		if err == nil && !fi.IsDir() && fi.Mode()&0o111 != 0 {
+			return nil
+		}
+		fmt.Fprintf(stderr,
+			"graph init: wrapper `%s` for verify command `%s` is missing or not executable.\n"+
+				"Restore it (e.g. `chmod +x %s`) and re-run `graph init`.\n",
+			bin, facts.TestCommand, bin)
+		return fmt.Errorf("missing wrapper: %s", bin)
+	}
+	if _, err := exec.LookPath(bin); err == nil {
+		return nil
+	}
+	fmt.Fprintf(stderr,
+		"graph init: `%s` (needed by the detected verify command `%s`) is not on PATH.\n"+
+			"Install it and re-run `graph init`.\n",
+		bin, facts.TestCommand)
+	return fmt.Errorf("missing tool: %s", bin)
 }
 
 func isTTY() bool {
@@ -263,7 +301,7 @@ func fillWorkflowTemplate(tmpl []byte, facts *detect.Facts) []byte {
 	}
 	s := string(tmpl)
 	s = strings.Replace(s,
-		"    # TODO: el detector rellena este comando en init\n    command: \"\"",
+		"    # rellena aquí tu comando de tests (p.ej. go test ./...)\n    command: \"\"",
 		"    command: \""+facts.TestCommand+"\"",
 		1)
 	return []byte(s)

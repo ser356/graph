@@ -42,7 +42,7 @@ nodes:
 
   verify:
     type: shell
-    # TODO: el detector rellena este comando en init
+    # rellena aquí tu comando de tests (p.ej. go test ./...)
     command: ""
     timeout: 10m
     routes:
