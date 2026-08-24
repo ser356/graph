@@ -69,7 +69,13 @@ type Engine struct {
 }
 
 // sessionState carries the paused-node context we need for Submit.
+// mu serialises consume() for this session so concurrent graph_submit
+// calls against the same session_id do not launch parallel Run()s on
+// the same (userID, sessionID) — which the ADK runner does not
+// support and which would leave iterators dangling. Also guards
+// trace/interruptID against the data race the old code carried.
 type sessionState struct {
+	mu          sync.Mutex
 	sessionID   string
 	interruptID string
 	trace       []TraceEntry
@@ -134,8 +140,9 @@ func (e *Engine) Start(ctx context.Context, request string) (*Result, error) {
 	sid := "gs-" + uuid.NewString()
 	msg := genai.NewContentFromText(request, genai.RoleUser)
 
+	st := &sessionState{sessionID: sid, request: request}
 	e.mu.Lock()
-	e.sessions[sid] = &sessionState{sessionID: sid, request: request}
+	e.sessions[sid] = st
 	e.mu.Unlock()
 
 	if e.store != nil {
@@ -144,7 +151,9 @@ func (e *Engine) Start(ctx context.Context, request string) (*Result, error) {
 		}
 	}
 
-	return e.consume(ctx, sid, msg)
+	st.mu.Lock()
+	defer st.mu.Unlock()
+	return e.consume(ctx, st, msg)
 }
 
 // Submit routes reply to the paused node identified by interruptID, then
@@ -156,6 +165,10 @@ func (e *Engine) Submit(ctx context.Context, sessionID, interruptID string, repl
 	if !ok {
 		return nil, fmt.Errorf("engine: unknown session %q", sessionID)
 	}
+
+	st.mu.Lock()
+	defer st.mu.Unlock()
+
 	if st.interruptID != "" && st.interruptID != interruptID {
 		// stale reply — the plan says to expose this as ErrNothingToResume.
 		return &Result{
@@ -181,7 +194,7 @@ func (e *Engine) Submit(ctx context.Context, sessionID, interruptID string, repl
 			},
 		}},
 	}
-	return e.consume(ctx, sessionID, msg)
+	return e.consume(ctx, st, msg)
 }
 
 // Status returns whatever we still know about a session in-process.
@@ -192,6 +205,8 @@ func (e *Engine) Status(sessionID string) (*Result, error) {
 	if !ok {
 		return nil, fmt.Errorf("engine: unknown session %q", sessionID)
 	}
+	st.mu.Lock()
+	defer st.mu.Unlock()
 	status := StatusDone
 	if st.interruptID != "" {
 		status = StatusPaused
@@ -206,14 +221,14 @@ func (e *Engine) Status(sessionID string) (*Result, error) {
 
 // consume drives the runner iterator for one turn and classifies the
 // outcome. It is the single place where ADK events are inspected.
-func (e *Engine) consume(ctx context.Context, sessionID string, msg *genai.Content) (*Result, error) {
-	e.mu.Lock()
-	st := e.sessions[sessionID]
-	e.mu.Unlock()
+//
+// Callers MUST hold st.mu before invoking consume; that lock serialises
+// Run() for this session and guards the trace/interruptID mutations
+// below.
+func (e *Engine) consume(ctx context.Context, st *sessionState, msg *genai.Content) (*Result, error) {
+	seq := e.rn.Run(ctx, UserID, st.sessionID, msg, agent.RunConfig{})
 
-	seq := e.rn.Run(ctx, UserID, sessionID, msg, agent.RunConfig{})
-
-	res := &Result{SessionID: sessionID}
+	res := &Result{SessionID: st.sessionID}
 	var terminalOutput any
 	var pausedFound bool
 	var firstError error
@@ -296,7 +311,7 @@ func (e *Engine) consume(ctx context.Context, sessionID string, msg *genai.Conte
 	res.Trace = append([]TraceEntry(nil), st.trace...)
 
 	if e.store != nil {
-		if err := e.store.UpdateSession(ctx, sessionID, res.Status, res.InterruptID, st.trace); err != nil {
+		if err := e.store.UpdateSession(ctx, st.sessionID, res.Status, res.InterruptID, st.trace); err != nil {
 			return res, fmt.Errorf("engine: persist state: %w", err)
 		}
 	}

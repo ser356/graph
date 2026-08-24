@@ -1,4 +1,4 @@
-/graph
+
 /dist/
 .graph/sessions.db
 *.test
@@ -7,4 +7,4 @@ coverage.out
 node_modules/
 
 # graft's local graph cache — regenerable, not committed (run `graft build`).
-graft/
+

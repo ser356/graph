@@ -1,0 +1,4414 @@
+{
+  "meta": {
+    "version": 1,
+    "nodeCount": 157,
+    "edgeCount": 358,
+    "languages": [
+      "go",
+      "javascript"
+    ],
+    "scopes": [
+      {
+        "prefix": "",
+        "label": "",
+        "markers": [
+          "go.mod"
+        ]
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "cmd/graph/main.go",
+      "name": "main.go",
+      "kind": "file",
+      "path": "cmd/graph/main.go",
+      "span": "L1-L139",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "c13687256f02eb683d0f4fbb1d904616e0c6fa810f66d1c98e64a2b1bc6423d9",
+      "chars": 3155,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "cmd/graph/main.go#cmdCheck",
+      "name": "cmdCheck",
+      "kind": "function",
+      "path": "cmd/graph/main.go",
+      "span": "L75-L88",
+      "signature": "func cmdCheck(args []string) int",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "a7cdcd86ea086cee93276e91b4093902a2505fb8ad0a454b5957934af24cfeae",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "cmd/graph/main.go#cmdInit",
+      "name": "cmdInit",
+      "kind": "function",
+      "path": "cmd/graph/main.go",
+      "span": "L58-L73",
+      "signature": "func cmdInit(args []string) int",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "12f6e055826d5917f5eb2644b194bca643fa98defce393374a0fc73df7cf1b42",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "cmd/graph/main.go#cmdMCP",
+      "name": "cmdMCP",
+      "kind": "function",
+      "path": "cmd/graph/main.go",
+      "span": "L110-L138",
+      "signature": "func cmdMCP(args []string) int",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "b58222208d8d02416251753d65a2a8b009cb4244ac96e50ef12979bf79455493",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "cmd/graph/main.go#cmdValidate",
+      "name": "cmdValidate",
+      "kind": "function",
+      "path": "cmd/graph/main.go",
+      "span": "L90-L108",
+      "signature": "func cmdValidate(args []string) int",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "a7a8a8524ecc2ee8bd4098bec982843992b782a73792ce28a9848f8e0259562a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "cmd/graph/main.go#main",
+      "name": "main",
+      "kind": "function",
+      "path": "cmd/graph/main.go",
+      "span": "L20-L45",
+      "signature": "func main()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "d552fb4a9fc6de9aa48f48a8c5055d78999471fa552cb225c23b48cc6f0fe53a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "cmd/graph/main.go#usage",
+      "name": "usage",
+      "kind": "function",
+      "path": "cmd/graph/main.go",
+      "span": "L47-L56",
+      "signature": "func usage()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "d8b249f07360668c20ac8afb23fa3420e9fea8495a0e73c159baaebd43d508db",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/check/check_test.go",
+      "name": "check_test.go",
+      "kind": "file",
+      "path": "internal/check/check_test.go",
+      "span": "L1-L69",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "5ef7dab1802a63e8d08408a8ef8fbe8858fe6ba8d0e96cc47ec44ac6a3740465",
+      "chars": 1367,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/check/check_test.go#TestCheckDetectsDrift",
+      "name": "TestCheckDetectsDrift",
+      "kind": "function",
+      "path": "internal/check/check_test.go",
+      "span": "L34-L57",
+      "signature": "func TestCheckDetectsDrift(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "263110d4c9cdb280edc01fc38e9c10460cfc0ca613004529fc3b9322077abfd8",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/check/check_test.go#TestCheckNoDrift",
+      "name": "TestCheckNoDrift",
+      "kind": "function",
+      "path": "internal/check/check_test.go",
+      "span": "L10-L32",
+      "signature": "func TestCheckNoDrift(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6a2a5bb67536babd00869907df8c57162a77071be4b8eedffccf08b4340a5097",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/check/check_test.go#writeFile",
+      "name": "writeFile",
+      "kind": "function",
+      "path": "internal/check/check_test.go",
+      "span": "L59-L68",
+      "signature": "func writeFile(t *testing.T, dir, rel, body string)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "c18de0a940c31eda534d209f7db342f1f966816ff02c337449eedbd67cf4a860",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/check/check.go",
+      "name": "check.go",
+      "kind": "file",
+      "path": "internal/check/check.go",
+      "span": "L1-L96",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f16fe56eef2270ee063804026e3ffb27443e633d79706857210dff68f27c17d5",
+      "chars": 2802,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/check/check.go#Compute",
+      "name": "Compute",
+      "kind": "function",
+      "path": "internal/check/check.go",
+      "span": "L40-L68",
+      "signature": "func Compute(dir string) (*Report, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b1875fc8dbd96f889aee609d76a1539ca8808dd1ef39967936f0e62111f7e8fb",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/check/check.go#extractShellCommand",
+      "name": "extractShellCommand",
+      "kind": "function",
+      "path": "internal/check/check.go",
+      "span": "L73-L95",
+      "signature": "func extractShellCommand(yamlText, nodeName string) string",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "7d753f6abac0c5c0c484fa2c45cb14e69d571ec89bc1cbce2043fa67724c7031",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/check/check.go#Report",
+      "name": "Report",
+      "kind": "struct",
+      "path": "internal/check/check.go",
+      "span": "L17-L19",
+      "signature": "Report",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0a4f5f7ee9fb7442a86af412e59f91098a7bfb63d6b5932afd7a63a79f809eb4",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/check/check.go#Run",
+      "name": "Run",
+      "kind": "function",
+      "path": "internal/check/check.go",
+      "span": "L22-L36",
+      "signature": "func Run(dir string, w io.Writer) (int, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8dfa48790e00b5816c0915856282bd65650f1a8cc61bb7af439d5a853495cfbe",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile_test.go",
+      "name": "compile_test.go",
+      "kind": "file",
+      "path": "internal/compile/compile_test.go",
+      "span": "L1-L157",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b233ebdb78d54161a63be4cf2b5355f3fe7c1500bd1755f74966831da52adbc0",
+      "chars": 3408,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile_test.go#TestCompileEdgesRejectsUndefinedNode",
+      "name": "TestCompileEdgesRejectsUndefinedNode",
+      "kind": "function",
+      "path": "internal/compile/compile_test.go",
+      "span": "L95-L107",
+      "signature": "func TestCompileEdgesRejectsUndefinedNode(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "703c94186a9d255b43cf81d40dcb2003379131140c12f66df36e2bbb13d23976",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile_test.go#TestCompileRejectsBadVersion",
+      "name": "TestCompileRejectsBadVersion",
+      "kind": "function",
+      "path": "internal/compile/compile_test.go",
+      "span": "L81-L93",
+      "signature": "func TestCompileRejectsBadVersion(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "aeb9e658516e50bd71605d88aa92849c8be684d563ae3284ff19e7f55ab27d11",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile_test.go#TestCompileRejectsUnknownType",
+      "name": "TestCompileRejectsUnknownType",
+      "kind": "function",
+      "path": "internal/compile/compile_test.go",
+      "span": "L67-L79",
+      "signature": "func TestCompileRejectsUnknownType(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3d22d6132254870aaab7343a425c78daa4e103c53c4f412354a5c1ced8f1d345",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile_test.go#TestCompileValid",
+      "name": "TestCompileValid",
+      "kind": "function",
+      "path": "internal/compile/compile_test.go",
+      "span": "L54-L65",
+      "signature": "func TestCompileValid(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8a615b090ac6b6bde12680d0b333494edb403610f9f5f93ec2cadb136654cb46",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile_test.go#TestGateEval",
+      "name": "TestGateEval",
+      "kind": "function",
+      "path": "internal/compile/compile_test.go",
+      "span": "L109-L140",
+      "signature": "func TestGateEval(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ad0b0797941d4dde1bd63704a5c9d726c3985900cb13e3474c72f956a9fe0e2c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile_test.go#TestGateEvalRejectsArithmetic",
+      "name": "TestGateEvalRejectsArithmetic",
+      "kind": "function",
+      "path": "internal/compile/compile_test.go",
+      "span": "L150-L156",
+      "signature": "func TestGateEvalRejectsArithmetic(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f26aefd0cb48eedb9c9d7a02c7367d6fc251b8298e881cf5e984d84f2623d593",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile_test.go#TestGateEvalRejectsUnknownIdent",
+      "name": "TestGateEvalRejectsUnknownIdent",
+      "kind": "function",
+      "path": "internal/compile/compile_test.go",
+      "span": "L142-L148",
+      "signature": "func TestGateEvalRejectsUnknownIdent(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "38f6cf515b729caa3c48655712f30902c953fb91ddba832c15c9a578a057ba9e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go",
+      "name": "compile.go",
+      "kind": "file",
+      "path": "internal/compile/compile.go",
+      "span": "L1-L269",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b6a685b5db307948d6ee80719767d09ace0edcf169aa32eb293c5dc4b0b54dda",
+      "chars": 7283,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go#addEdge",
+      "name": "addEdge",
+      "kind": "function",
+      "path": "internal/compile/compile.go",
+      "span": "L202-L257",
+      "signature": "func addEdge(b *workflow.EdgeBuilder, e EdgeSpec, built map[string]workflow.Node, idx int) error",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "9070bcaeb27757034a1121c80b28252a01e496585b497927ab386239e61a1c63",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go#buildEdges",
+      "name": "buildEdges",
+      "kind": "function",
+      "path": "internal/compile/compile.go",
+      "span": "L183-L191",
+      "signature": "func buildEdges(p *Plan, built map[string]workflow.Node) ([]workflow.Edge, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "437de5af610ee588c986a8e1ab741a83df63adf64180ec2ea3d20d8a58115568",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go#buildGateRules",
+      "name": "buildGateRules",
+      "kind": "function",
+      "path": "internal/compile/compile.go",
+      "span": "L153-L181",
+      "signature": "func buildGateRules(specs []GateRule) ([]nodes.GateRuleFn, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "149eb383a05c3ccd11fe792aadcf817ba5a803e7166cb78c1f119d04249464e7",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go#buildNode",
+      "name": "buildNode",
+      "kind": "function",
+      "path": "internal/compile/compile.go",
+      "span": "L90-L151",
+      "signature": "func buildNode(name string, spec NodeSpec, maxAttempts int) (workflow.Node, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "aff87b0a9616ba5b2f4409421ec014cdef472ddfe12a287c3cf6eb381538a84f",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go#buildNodes",
+      "name": "buildNodes",
+      "kind": "function",
+      "path": "internal/compile/compile.go",
+      "span": "L75-L88",
+      "signature": "func buildNodes(p *Plan) (map[string]workflow.Node, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "9c6fc67775784a154e170c925310e163885ec9001325c46fda421266412c97e7",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go#Compile",
+      "name": "Compile",
+      "kind": "function",
+      "path": "internal/compile/compile.go",
+      "span": "L46-L73",
+      "signature": "func Compile(p *Plan, workflowName string) (*Compiled, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f233b2dbfd975a393b7a66a41fe873da353bed453a9ccccd2019d84c5e2df11e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go#Compiled",
+      "name": "Compiled",
+      "kind": "struct",
+      "path": "internal/compile/compile.go",
+      "span": "L17-L27",
+      "signature": "Compiled",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f98ab1e843c77a865e152955b835f9c33a9505a88859de8eaab4d8ab27e08bf0",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go#LoadBytes",
+      "name": "LoadBytes",
+      "kind": "function",
+      "path": "internal/compile/compile.go",
+      "span": "L37-L43",
+      "signature": "func LoadBytes(data []byte, workflowName string) (*Compiled, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "afd2f1478b219a5cf8a2e6a769042df60ce459e042f5fbc612c789dff24b42a7",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go#LoadFile",
+      "name": "LoadFile",
+      "kind": "function",
+      "path": "internal/compile/compile.go",
+      "span": "L31-L34",
+      "signature": "func LoadFile(path, workflowName string) (*Compiled, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "c27a33fc48aaf73439462d73a9370c4baafd11289df7fc3180e0362cbe8cd041",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/compile.go#resolveNode",
+      "name": "resolveNode",
+      "kind": "function",
+      "path": "internal/compile/compile.go",
+      "span": "L259-L268",
+      "signature": "func resolveNode(name string, built map[string]workflow.Node) (workflow.Node, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "18470e244d71b16e09a533adef958481d1774704921e0543c4b6ab8c107880b4",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/gate.go",
+      "name": "gate.go",
+      "kind": "file",
+      "path": "internal/compile/gate.go",
+      "span": "L1-L410",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "91a38b305b0e86acde29be8e9c2063ac67362b04b467cf81cfa1ac8ba5771334",
+      "chars": 8490,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/gate.go#compare",
+      "name": "compare",
+      "kind": "function",
+      "path": "internal/compile/gate.go",
+      "span": "L325-L383",
+      "signature": "func compare(op string, left, right any) (bool, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "d568a9b5c079d4b78311df0b832aa3d282d605b4517811e14fed38bdc5296b28",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/gate.go#evalGate",
+      "name": "evalGate",
+      "kind": "function",
+      "path": "internal/compile/gate.go",
+      "span": "L25-L40",
+      "signature": "func evalGate(expr string, data map[string]any) (bool, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "4317d58bd389e6216ec4d19bd673fe8bc92bf01ffe5f43bc7a8be8c8a2845894",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser",
+      "name": "gateParser",
+      "kind": "struct",
+      "path": "internal/compile/gate.go",
+      "span": "L42-L46",
+      "signature": "gateParser",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "ab759a3bfa25d4e59d0cd6aef58bf0817a935a7e6be9d8d6c47e768bb1d92d0e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.consume",
+      "name": "consume",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L285-L292",
+      "signature": "func (p *gateParser) consume(tok string) bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "9ca07aa27301181c5fd8701aa006977b4936070437710e5ab49f71e04bf683a6",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.consumeIdent",
+      "name": "consumeIdent",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L294-L309",
+      "signature": "func (p *gateParser) consumeIdent(name string) bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "214f3350909d5c366f751d9fc207504a687047194c84557d5507e2b123707bb2",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.maybeCompare",
+      "name": "maybeCompare",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L165-L185",
+      "signature": "func (p *gateParser) maybeCompare(left any) (any, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "36189e3dabafc84de742e5b474030922086536b5ef4e4e96e8913eb7aa058bdd",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.parseExpr",
+      "name": "parseExpr",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L54-L89",
+      "signature": "func (p *gateParser) parseExpr() (any, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "fc483694a61b68811bb876b18f2db9f71a52d015242ea22ef91f7946d29f95c5",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.parseIdent",
+      "name": "parseIdent",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L268-L283",
+      "signature": "func (p *gateParser) parseIdent() (string, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "4ac0884c21e8d6ee773fd9fb05e7f2d9fba2be62841343f60e3ea30482e0c8e6",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.parseList",
+      "name": "parseList",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L241-L266",
+      "signature": "func (p *gateParser) parseList() (any, bool, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "b2b60630e1658d80a9eb77bd698ac3136814af19e732d40aae90ae47e8e3852a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.parseNumber",
+      "name": "parseNumber",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L226-L239",
+      "signature": "func (p *gateParser) parseNumber() (any, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "a6094bea89f31761134f2e8ade6a8a81beb1d219aba54d8f87eecb26759bb558",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.parsePrimary",
+      "name": "parsePrimary",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L107-L161",
+      "signature": "func (p *gateParser) parsePrimary() (any, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "62b8887c28509c4c1c251529ad29dfa798809fbe903677f7254bbc1bece7da27",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.parseString",
+      "name": "parseString",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L211-L224",
+      "signature": "func (p *gateParser) parseString() (any, bool, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "05f6f2597a43476f50720c2cdc49c0e650045e02b743f07ea73eeabf79bd5042",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.parseTerm",
+      "name": "parseTerm",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L91-L105",
+      "signature": "func (p *gateParser) parseTerm() (any, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "88700376ff9ae12239dd7c92645fbb01a2745fa5df942cc6d844afe2b8dfe1d2",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.skipWS",
+      "name": "skipWS",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L48-L52",
+      "signature": "func (p *gateParser) skipWS()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "879dded402ee3b9a5b7da83c2edafab8c481a183e7db2c29c294d03c9eb1246a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#gateParser.tryLiteral",
+      "name": "tryLiteral",
+      "kind": "method",
+      "path": "internal/compile/gate.go",
+      "span": "L187-L209",
+      "signature": "func (p *gateParser) tryLiteral() (any, bool, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "f7af66b3677cad9875b816bd53fb11c0a901fb464d33c5d37b5e3b1d13bd8b05",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "gateParser"
+    },
+    {
+      "id": "internal/compile/gate.go#inOp",
+      "name": "inOp",
+      "kind": "function",
+      "path": "internal/compile/gate.go",
+      "span": "L397-L409",
+      "signature": "func inOp(left, right any) (bool, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "3cf9a2adb1221c8a5842038d83e4852706d8b7984f13cec3336907dbc137e644",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/gate.go#lengthOf",
+      "name": "lengthOf",
+      "kind": "function",
+      "path": "internal/compile/gate.go",
+      "span": "L311-L323",
+      "signature": "func lengthOf(v any) int",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "8def554ddd9f4b140262ac4d8b6d545cd52102c72eaf404e474c9f8703c32217",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/gate.go#toFloat",
+      "name": "toFloat",
+      "kind": "function",
+      "path": "internal/compile/gate.go",
+      "span": "L385-L395",
+      "signature": "func toFloat(v any) (float64, bool)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "d6fd23fa09ad15876bf6040c4bcb17bcaccc2d882d305b88fd5b904c69295c5c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/loadfile.go",
+      "name": "loadfile.go",
+      "kind": "file",
+      "path": "internal/compile/loadfile.go",
+      "span": "L1-L12",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "a8ed0fa03c816945a921382e8e029a655ec4a0ed5bf0205e6601a795addf3bbb",
+      "chars": 186,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/loadfile.go#loadFile",
+      "name": "loadFile",
+      "kind": "function",
+      "path": "internal/compile/loadfile.go",
+      "span": "L5-L11",
+      "signature": "func loadFile(path, name string) (*Compiled, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "6757cadacc22f16be9796cfe2cad23af53d2ac14edd96ad9abd270232c0dc839",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/types.go",
+      "name": "types.go",
+      "kind": "file",
+      "path": "internal/compile/types.go",
+      "span": "L1-L51",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "55263ebbea3e6787cafd1783a9b60adf8b3090fc1b6c607bc9075146ed8cf642",
+      "chars": 1600,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/types.go#EdgeSpec",
+      "name": "EdgeSpec",
+      "kind": "type",
+      "path": "internal/compile/types.go",
+      "span": "L50-L50",
+      "signature": "EdgeSpec []any",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "405ac00489a808708559508323759aab306e4ccb6f998eb8d501bc9be36edc2c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/types.go#GateRule",
+      "name": "GateRule",
+      "kind": "struct",
+      "path": "internal/compile/types.go",
+      "span": "L39-L43",
+      "signature": "GateRule",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "94e0a16afdfaaec46746b05be0890fce813d2149cb45b1dc2d45078a9034fdb9",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/types.go#NodeSpec",
+      "name": "NodeSpec",
+      "kind": "struct",
+      "path": "internal/compile/types.go",
+      "span": "L13-L35",
+      "signature": "NodeSpec",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8ec9081cff0133453593711b78cdddefb884ed93cb7aba5857dfb280fa0cea39",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/compile/types.go#Plan",
+      "name": "Plan",
+      "kind": "struct",
+      "path": "internal/compile/types.go",
+      "span": "L4-L9",
+      "signature": "Plan",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "7b717e222c39b75ccb45785e0f0181a0c30514e97f0594700920c325e7768b4f",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go",
+      "name": "detect_test.go",
+      "kind": "file",
+      "path": "internal/detect/detect_test.go",
+      "span": "L1-L212",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "803c08ba00354d68267464e305df075ed33e106144be052348f111d2f2457f88",
+      "chars": 4975,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectCIRuns",
+      "name": "TestDetectCIRuns",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L48-L87",
+      "signature": "func TestDetectCIRuns(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "73950f9c93b1c2c53c35b37a930ec993a3c6a9b8a01f635d25ac3f0bd1b1c13b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectDotnetTest",
+      "name": "TestDetectDotnetTest",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L89-L101",
+      "signature": "func TestDetectDotnetTest(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f730a20bf3fb832fb54dd569d787d5452d33f5a437b1433c9589ba09fee01550",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectElixir",
+      "name": "TestDetectElixir",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L183-L195",
+      "signature": "func TestDetectElixir(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ae79bfb52c46bf8bc3c94fdfa6479b3167beaa8185aafd3baaf463fd5635f600",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectGoTestCommand",
+      "name": "TestDetectGoTestCommand",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L9-L21",
+      "signature": "func TestDetectGoTestCommand(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9e29a3658a9b9354f0a45795beacfcccfe802c07ac35dfeeb0ac194034854fc3",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectGradleWrapper",
+      "name": "TestDetectGradleWrapper",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L134-L149",
+      "signature": "func TestDetectGradleWrapper(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "260d2f47beea54666ee476db0ed8ccc48da73f2e41be28ffeed843ded460e639",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectMakeTest",
+      "name": "TestDetectMakeTest",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L23-L35",
+      "signature": "func TestDetectMakeTest(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0f7ef19c3e69b8edc25a768c0dc11c63746f9adf26d974b3f5f7193e7f757887",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectMavenNoWrapper",
+      "name": "TestDetectMavenNoWrapper",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L120-L132",
+      "signature": "func TestDetectMavenNoWrapper(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "bcb1dd17f24b94754edaa32d0104d3b72ccf54bae15fcc46b3c11bde79d7636c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectMavenWrapper",
+      "name": "TestDetectMavenWrapper",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L103-L118",
+      "signature": "func TestDetectMavenWrapper(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "917c83231159a357d515cb0bc3fb0bd778f7a1f98cdaee5a4e4b8ad48e823a1e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectNoInference",
+      "name": "TestDetectNoInference",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L37-L46",
+      "signature": "func TestDetectNoInference(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ceaea89f7064c57e37e8a46e863c50accc8a172570735ed6637d8d06cf6398fe",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectPnpm",
+      "name": "TestDetectPnpm",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L151-L167",
+      "signature": "func TestDetectPnpm(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "55f756e117e6d6191ff8adf5bafd246d211486354ec3f063b010c2892ea530ac",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestDetectRubyGemfile",
+      "name": "TestDetectRubyGemfile",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L169-L181",
+      "signature": "func TestDetectRubyGemfile(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "a68289adc5ea7cfb1a99c46c1b0e43528cd694ee0fc26d40a286f0c1f874bfe4",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect_test.go#TestRequiredBinary",
+      "name": "TestRequiredBinary",
+      "kind": "function",
+      "path": "internal/detect/detect_test.go",
+      "span": "L197-L211",
+      "signature": "func TestRequiredBinary(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b20833f765ed7934e3fa32640835a992fc049b6225ea86fa928f80427d4c6997",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go",
+      "name": "detect.go",
+      "kind": "file",
+      "path": "internal/detect/detect.go",
+      "span": "L1-L291",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "fb3943731a483f7e79b8f2193f479559c1a13c4e5c52c026d4247fe18b75d2a2",
+      "chars": 7997,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#CIRun",
+      "name": "CIRun",
+      "kind": "struct",
+      "path": "internal/detect/detect.go",
+      "span": "L28-L33",
+      "signature": "CIRun",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8072c7e7c9fd3f736129aff16713bf70b101e8c811b8f5382c097ad6be2a99d9",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#detectCIRuns",
+      "name": "detectCIRuns",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L220-L246",
+      "signature": "func detectCIRuns(dir string) ([]CIRun, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "1286b50fd28192daa97539028b541c18762878d3b8b221c6c703ced7c393d1b2",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#detectGradle",
+      "name": "detectGradle",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L170-L181",
+      "signature": "func detectGradle(dir string) string",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "6b1ab34fc4929b1f3c4cf002a881b70b436aa4fedad7ba394c32887636d02004",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#detectMaven",
+      "name": "detectMaven",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L158-L166",
+      "signature": "func detectMaven(dir string) string",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "94f9c920fcf01985072dcea24c94388cd498410f308501ac3ae65725ac53732a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#detectTestCommand",
+      "name": "detectTestCommand",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L62-L103",
+      "signature": "func detectTestCommand(dir string) string",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "cffe562c4a5f083b8d45f9d7c1cb0eb6ff6dfe55f46ca6b79ce870ddea249664",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#exists",
+      "name": "exists",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L183-L186",
+      "signature": "func exists(p string) bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "a75cdbb70d46df03ffa0e5c9a258e62c059118eb9b53be0639155e79350a8c83",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#Facts",
+      "name": "Facts",
+      "kind": "struct",
+      "path": "internal/detect/detect.go",
+      "span": "L14-L24",
+      "signature": "Facts",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "69f41fed7d947c49ecf4ecc1a0dd2f457a18813038c50140017d0c39ce81cae2",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#hasDotnetProject",
+      "name": "hasDotnetProject",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L120-L137",
+      "signature": "func hasDotnetProject(dir string) bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "42584e614c9e7a7f5cf5706ea80596e5ce0102f6c70162fb58b3420f95551003",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#hasMakeTarget",
+      "name": "hasMakeTarget",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L205-L217",
+      "signature": "func hasMakeTarget(makefile, target string) bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "2db51b7a34885a5614a126b281d155091226ed9e224454402502439f30e433cc",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#hasNpmTest",
+      "name": "hasNpmTest",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L192-L203",
+      "signature": "func hasNpmTest(pkg string) bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "d1812efa8fa3638d00b37ec3b077a847c2e1345c63eb1d1336b672bac2064ba1",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#isDir",
+      "name": "isDir",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L187-L190",
+      "signature": "func isDir(p string) bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "5f2170b36fc5ecc5d0825231adec8d5c65e57dd623b73f22b950cf9736bc245c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#needsSecrets",
+      "name": "needsSecrets",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L288-L290",
+      "signature": "func needsSecrets(cmd string) bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "3b147e2b1a9f8c13001178cf3c8befb069e809ebfa86c3dfaeab6b6df26368ff",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#nodeRunner",
+      "name": "nodeRunner",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L142-L153",
+      "signature": "func nodeRunner(dir string) string",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "bc305161feb53bc88d10f76cacc362eb763239c851d663612219aad37a6bb718",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#parseWorkflowRuns",
+      "name": "parseWorkflowRuns",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L249-L283",
+      "signature": "func parseWorkflowRuns(filename string, data []byte) []CIRun",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "501d773761034700abbc2ce9334c59dcfbef9b9f266079e52a50b278961dfb68",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#Repo",
+      "name": "Repo",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L36-L45",
+      "signature": "func Repo(dir string) (*Facts, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d02cf1d0774a9bb0512518680cb753c9fba1b5b343ff8f8d573f0b0b69727313",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/detect/detect.go#RequiredBinary",
+      "name": "RequiredBinary",
+      "kind": "function",
+      "path": "internal/detect/detect.go",
+      "span": "L109-L118",
+      "signature": "func RequiredBinary(cmd string) string",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3e097e24f6221d32d1895a2f7bf0217a6d5a2e6934a9e13a9e94794254f23971",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/engine_test.go",
+      "name": "engine_test.go",
+      "kind": "file",
+      "path": "internal/engine/engine_test.go",
+      "span": "L1-L98",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ba016f411def6dfd1786285f30fbaf1c8c67748f602b4c212d85784c9b11f117",
+      "chars": 2431,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/engine_test.go#TestStartPausesThenSubmitCompletes",
+      "name": "TestStartPausesThenSubmitCompletes",
+      "kind": "function",
+      "path": "internal/engine/engine_test.go",
+      "span": "L29-L61",
+      "signature": "func TestStartPausesThenSubmitCompletes(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "7803c1752a30236797bee59602dc4038fb13b7e1dbd40532f0b5ed845ab644c6",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/engine_test.go#TestSubmitInvalidSchemaReturnsRejected",
+      "name": "TestSubmitInvalidSchemaReturnsRejected",
+      "kind": "function",
+      "path": "internal/engine/engine_test.go",
+      "span": "L63-L97",
+      "signature": "func TestSubmitInvalidSchemaReturnsRejected(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "fcc51bb1a9a3438fa78ef4f31fc6a15235d2a5e2fa4b14d5a55c03f500726b81",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/engine.go",
+      "name": "engine.go",
+      "kind": "file",
+      "path": "internal/engine/engine.go",
+      "span": "L1-L346",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e9403ba2c955a49478fc4cc5fa61e7c73c39b3ab359f9fa8c464d64c256d998b",
+      "chars": 10112,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/engine.go#Engine",
+      "name": "Engine",
+      "kind": "struct",
+      "path": "internal/engine/engine.go",
+      "span": "L62-L69",
+      "signature": "Engine",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e4a7d45c512360a08823a00bcb01aa11820920179137302d09cbd17de9525c34",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/engine.go#Engine.Close",
+      "name": "Close",
+      "kind": "method",
+      "path": "internal/engine/engine.go",
+      "span": "L130-L135",
+      "signature": "func (e *Engine) Close() error",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0c5103c99b91dc3d52dc3baed086d531e2ca682e738110d4e0f9bc8843fb0684",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Engine"
+    },
+    {
+      "id": "internal/engine/engine.go#Engine.consume",
+      "name": "consume",
+      "kind": "method",
+      "path": "internal/engine/engine.go",
+      "span": "L228-L319",
+      "signature": "func (e *Engine) consume(ctx context.Context, st *sessionState, msg *genai.Content) (*Result, error)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "062e04519f22fab671f76d3a3af1b69641732918cddc6d2fc4400e5f0177e899",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Engine"
+    },
+    {
+      "id": "internal/engine/engine.go#Engine.SessionEvents",
+      "name": "SessionEvents",
+      "kind": "method",
+      "path": "internal/engine/engine.go",
+      "span": "L340-L345",
+      "signature": "func (e *Engine) SessionEvents(ctx context.Context, sessionID string) ([]*session.Event, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "75d7cce07a4bbd724c428406f72824a0f61d1614574d16fefb5d6d08635b81cd",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Engine"
+    },
+    {
+      "id": "internal/engine/engine.go#Engine.Start",
+      "name": "Start",
+      "kind": "method",
+      "path": "internal/engine/engine.go",
+      "span": "L139-L157",
+      "signature": "func (e *Engine) Start(ctx context.Context, request string) (*Result, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "19a83eb2f446433bf4f814850d7d790d3ed8b398b3ea4b5bfaac0a0d8f29ce1b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Engine"
+    },
+    {
+      "id": "internal/engine/engine.go#Engine.Status",
+      "name": "Status",
+      "kind": "method",
+      "path": "internal/engine/engine.go",
+      "span": "L201-L220",
+      "signature": "func (e *Engine) Status(sessionID string) (*Result, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0034920d8817ffeea86b1984e098212618a9d122d9e5d3d11d427019c64ef142",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Engine"
+    },
+    {
+      "id": "internal/engine/engine.go#Engine.Submit",
+      "name": "Submit",
+      "kind": "method",
+      "path": "internal/engine/engine.go",
+      "span": "L161-L198",
+      "signature": "func (e *Engine) Submit(ctx context.Context, sessionID, interruptID string, reply any) (*Result, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e4f1acbd12d0b9a3f7f1e542a1e905f814f0082ba7b953b19f9b737e1bf6486a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Engine"
+    },
+    {
+      "id": "internal/engine/engine.go#New",
+      "name": "New",
+      "kind": "function",
+      "path": "internal/engine/engine.go",
+      "span": "L93-L127",
+      "signature": "func New(wf *workflow.Workflow, edges []workflow.Edge, dbPath string) (*Engine, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "dff52ab9228ac6dfa0a7c940308997b4e65dfda07f339cf7d8ed9d5f013f8cfc",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/engine.go#Result",
+      "name": "Result",
+      "kind": "struct",
+      "path": "internal/engine/engine.go",
+      "span": "L38-L48",
+      "signature": "Result",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b1a1dc53a3f5b018c3d24ed41ed93299897f7ddbe7456291bde9d5b927dcce70",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/engine.go#schemaAsMap",
+      "name": "schemaAsMap",
+      "kind": "function",
+      "path": "internal/engine/engine.go",
+      "span": "L323-L336",
+      "signature": "func schemaAsMap(s any) map[string]any",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "5149b046603ca83816ea727f2352fcc20f8c26b2e4e53d5ee2f1582c317ea2fc",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/engine.go#sessionState",
+      "name": "sessionState",
+      "kind": "struct",
+      "path": "internal/engine/engine.go",
+      "span": "L77-L83",
+      "signature": "sessionState",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "6808927cb93bd0d1472b4024e76e6da10fa0bf5a34a47d4717162564c775ec7a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/engine.go#TraceEntry",
+      "name": "TraceEntry",
+      "kind": "struct",
+      "path": "internal/engine/engine.go",
+      "span": "L52-L59",
+      "signature": "TraceEntry",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3f3c2f880466ce263f220a40dd10511b27f9a7599a2cb7ed28f925397cfce1d7",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/store.go",
+      "name": "store.go",
+      "kind": "file",
+      "path": "internal/engine/store.go",
+      "span": "L1-L171",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "cf64e47a1d97625dd0d60f2dfd13ba1439d446f7df8dff173df00b239026c346",
+      "chars": 5192,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/store.go#initSchema",
+      "name": "initSchema",
+      "kind": "function",
+      "path": "internal/engine/store.go",
+      "span": "L46-L70",
+      "signature": "func initSchema(db *sql.DB) error",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "6f6b6433f98d85664b6ff8baec54aaed317c5fe5eaa979fdd9a935c6455f57df",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/store.go#OpenStore",
+      "name": "OpenStore",
+      "kind": "function",
+      "path": "internal/engine/store.go",
+      "span": "L27-L41",
+      "signature": "func OpenStore(path string) (*Store, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "e2b2d240ace6fac1166c03c388499018a1b58de548062816ccaa6ebaa118f36e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/store.go#SessionEnvelope",
+      "name": "SessionEnvelope",
+      "kind": "struct",
+      "path": "internal/engine/store.go",
+      "span": "L141-L149",
+      "signature": "SessionEnvelope",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9cde29ffec10483705d4b544b46c19ddf0198becb1fd54330ac30d311189cf36",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/store.go#Store",
+      "name": "Store",
+      "kind": "struct",
+      "path": "internal/engine/store.go",
+      "span": "L21-L23",
+      "signature": "Store",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6a4e4944a3bf670e3c7cad37a511e316b3667d5741e6112cfcd29ce9ab0c5b55",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/engine/store.go#Store.AppendEvent",
+      "name": "AppendEvent",
+      "kind": "method",
+      "path": "internal/engine/store.go",
+      "span": "L102-L114",
+      "signature": "func (s *Store) AppendEvent(ctx context.Context, sessionID string, seq int, ev *session.Event) error",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9e8efb86130531d4d550a2dbe982ca96ddd3bc8a28850dedf6d512a78af04b4d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Store"
+    },
+    {
+      "id": "internal/engine/store.go#Store.Close",
+      "name": "Close",
+      "kind": "method",
+      "path": "internal/engine/store.go",
+      "span": "L44-L44",
+      "signature": "func (s *Store) Close() error",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "2b0813b127b152e0ae1d2e59f39e7c2e137acc7535330719382263a803ab6177",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Store"
+    },
+    {
+      "id": "internal/engine/store.go#Store.GetSession",
+      "name": "GetSession",
+      "kind": "method",
+      "path": "internal/engine/store.go",
+      "span": "L152-L170",
+      "signature": "func (s *Store) GetSession(ctx context.Context, id string) (*SessionEnvelope, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8da0ff6ec513bf899481fa6968a820de142329ff676f4d3b918b14981c8bbf8a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Store"
+    },
+    {
+      "id": "internal/engine/store.go#Store.LoadEvents",
+      "name": "LoadEvents",
+      "kind": "method",
+      "path": "internal/engine/store.go",
+      "span": "L117-L138",
+      "signature": "func (s *Store) LoadEvents(ctx context.Context, sessionID string) ([]*session.Event, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "a70b5125c79ba1063f9269241c1f063dde90ebf1c7ed661a063e784eb3262af2",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Store"
+    },
+    {
+      "id": "internal/engine/store.go#Store.SaveSession",
+      "name": "SaveSession",
+      "kind": "method",
+      "path": "internal/engine/store.go",
+      "span": "L73-L81",
+      "signature": "func (s *Store) SaveSession(ctx context.Context, id, request string) error",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "74a9226fda2a2d2bfd1f2cf9dbe2eb55a172d58b345755ac08ba2d016290b313",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Store"
+    },
+    {
+      "id": "internal/engine/store.go#Store.UpdateSession",
+      "name": "UpdateSession",
+      "kind": "method",
+      "path": "internal/engine/store.go",
+      "span": "L84-L98",
+      "signature": "func (s *Store) UpdateSession(ctx context.Context, id, status, interruptID string, trace []TraceEntry) error",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "beb0f28608712fd24f7588054a12f9b9410b0ccdaa839c184a9e8b2019e81332",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Store"
+    },
+    {
+      "id": "internal/initcmd/init.go",
+      "name": "init.go",
+      "kind": "file",
+      "path": "internal/initcmd/init.go",
+      "span": "L1-L343",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1d6b576c324ae354a35a3c6cc7db744058e2cef3ef9ed0930d756d367a733419",
+      "chars": 9047,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#Action",
+      "name": "Action",
+      "kind": "struct",
+      "path": "internal/initcmd/init.go",
+      "span": "L36-L42",
+      "signature": "Action",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "2e3b4c8448c9466b8bf5076dda6a6f8d3724f104ea5a55184cd600f896e0aa08",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#Action.apply",
+      "name": "apply",
+      "kind": "method",
+      "path": "internal/initcmd/init.go",
+      "span": "L311-L319",
+      "signature": "func (a *Action) apply() error",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "623f3b9389cb5d22ea66b241560ce830f6d9f98abde1f854749f710c83b7a2ec",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Action"
+    },
+    {
+      "id": "internal/initcmd/init.go#bytesEqual",
+      "name": "bytesEqual",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L321-L331",
+      "signature": "func bytesEqual(a, b []byte) bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "0e8ffc0259279089d137fe6608ad265a52eff68a8f5153b2b39a6797c2f4d6e1",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#ensureBinaryOnPath",
+      "name": "ensureBinaryOnPath",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L108-L116",
+      "signature": "func ensureBinaryOnPath() error",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "d7e436a15192ca5a2a7ecfaa77d367b1ced8b093db13e61bcbd37166da794a81",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#ensureVerifyToolInstalled",
+      "name": "ensureVerifyToolInstalled",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L122-L151",
+      "signature": "func ensureVerifyToolInstalled(dir string, facts *detect.Facts, stderr io.Writer) error",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "a0dacd5f2b01e1ba0655ed7c55e35f3e3986e4715fad58c04dea125cfd8c9818",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#fillWorkflowTemplate",
+      "name": "fillWorkflowTemplate",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L298-L308",
+      "signature": "func fillWorkflowTemplate(tmpl []byte, facts *detect.Facts) []byte",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "1960cf9e2df05d0f492ac27177e22fc852570b9203cd17e8038e13bd85b2de5e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#hasGitignoreLine",
+      "name": "hasGitignoreLine",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L287-L294",
+      "signature": "func hasGitignoreLine(data []byte, line string) bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "8c53e2712de80478ef32a5262a10f00dfa2024b79dbc05debfbcc7ed4a1b7b2f",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#isTTY",
+      "name": "isTTY",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L153-L159",
+      "signature": "func isTTY() bool",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "b4783d9e6df2b390cb5d0399b8bc3dfc638b7e6e5db2687099f958e3daf75c87",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#mergeMCP",
+      "name": "mergeMCP",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L242-L255",
+      "signature": "func mergeMCP(existing map[string]any, our map[string]any) map[string]any",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "182210cb82f88906145b526a126f82dbb1dea033beb28cbac198038660ccfc4e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#Options",
+      "name": "Options",
+      "kind": "struct",
+      "path": "internal/initcmd/init.go",
+      "span": "L26-L33",
+      "signature": "Options",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ac07f6265e1c1b084e0a0f4d4a98cf62feb418247d3fb68b55dd5067516fe4f4",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#planFile",
+      "name": "planFile",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L163-L188",
+      "signature": "func planFile(path string, want []byte, force, replaceEntirely bool) Action",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "a3412f883d6f3b90f4484d57447ff067e248dd589e51311f577a4779377aee47",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#planGitignore",
+      "name": "planGitignore",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L258-L285",
+      "signature": "func planGitignore(path string) Action",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "5a0167822a625161f1c66078a62bda4d911aa38659c9a2b2c2a037bd501395c9",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#planMCP",
+      "name": "planMCP",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L192-L238",
+      "signature": "func planMCP(path string) Action",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "e0d7fad84c61ee571bbc94a6872e4f831ce3cee75d65547e544bc1b5d7873691",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#renderPlan",
+      "name": "renderPlan",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L333-L342",
+      "signature": "func renderPlan(w io.Writer, actions []Action)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "d92993b8025cf3e1b86eb480a55ea70dc380ec4b9ba92c7b5a7a271269a0695c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/initcmd/init.go#Run",
+      "name": "Run",
+      "kind": "function",
+      "path": "internal/initcmd/init.go",
+      "span": "L45-L103",
+      "signature": "func Run(opts Options) ([]Action, error)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "807a580debd316d9f5a66e52843306f9b4bf5c121adcbbda52a6abd51e31089e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/mcpsrv/server_test.go",
+      "name": "server_test.go",
+      "kind": "file",
+      "path": "internal/mcpsrv/server_test.go",
+      "span": "L1-L105",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9604879ee4ac876078d7136947d01fdb254e0e715937f32dd8aad7b3d6ee3eea",
+      "chars": 2851,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/mcpsrv/server_test.go#call",
+      "name": "call",
+      "kind": "function",
+      "path": "internal/mcpsrv/server_test.go",
+      "span": "L83-L104",
+      "signature": "func call(t *testing.T, ctx context.Context, sess *mcp.ClientSession, name string, args map[string]any) *engine.Result",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "1b7546835f0c8dfea661aa824cc78c8f82e9097bf00e2e9bb6f39a7f4da14e34",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/mcpsrv/server_test.go#TestMCPStartSubmitRoundTrip",
+      "name": "TestMCPStartSubmitRoundTrip",
+      "kind": "function",
+      "path": "internal/mcpsrv/server_test.go",
+      "span": "L36-L79",
+      "signature": "func TestMCPStartSubmitRoundTrip(t *testing.T)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b8d23bbf92e0337566d294bdd5d7fe3f974dcb356113afc60a96fb36455d5802",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/mcpsrv/server.go",
+      "name": "server.go",
+      "kind": "file",
+      "path": "internal/mcpsrv/server.go",
+      "span": "L1-L98",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "529df173f4bd2e5e3615d529ba16e09fae3214b5d3d1538fef5f5bcdd9bd71eb",
+      "chars": 3247,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/mcpsrv/server.go#Build",
+      "name": "Build",
+      "kind": "function",
+      "path": "internal/mcpsrv/server.go",
+      "span": "L38-L91",
+      "signature": "func Build(eng *engine.Engine) *mcp.Server",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8d3ff7da9c3621b838ea7b4b3e615f7f78457ad6076ce1c43d2c73f425ea7f9e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/mcpsrv/server.go#Serve",
+      "name": "Serve",
+      "kind": "function",
+      "path": "internal/mcpsrv/server.go",
+      "span": "L95-L97",
+      "signature": "func Serve(ctx context.Context, eng *engine.Engine) error",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "bf687cb7a628d7cf2464a3a4765ee1a5ef9c39aa4273697be99396d5df422eb2",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/mcpsrv/server.go#StartArgs",
+      "name": "StartArgs",
+      "kind": "struct",
+      "path": "internal/mcpsrv/server.go",
+      "span": "L20-L22",
+      "signature": "StartArgs",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "c9ad32ae297bafa4af0145cec2556c7cc8119568807aff56f7838f6abf0bd10d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/mcpsrv/server.go#StatusArgs",
+      "name": "StatusArgs",
+      "kind": "struct",
+      "path": "internal/mcpsrv/server.go",
+      "span": "L32-L34",
+      "signature": "StatusArgs",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ccbec796ae3ba0863498e4d032a295fb6460d4f6041d646193178091f121b373",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/mcpsrv/server.go#SubmitArgs",
+      "name": "SubmitArgs",
+      "kind": "struct",
+      "path": "internal/mcpsrv/server.go",
+      "span": "L25-L29",
+      "signature": "SubmitArgs",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f4979a9ddf35fbf0715c6412e3610fc0fd2d48ef8a4e11f97edd253eb476db24",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/nodes/nodes.go",
+      "name": "nodes.go",
+      "kind": "file",
+      "path": "internal/nodes/nodes.go",
+      "span": "L1-L262",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "76170be8cce62f5cc2a12b2ecaa057e8232c9b4e4cb1b620156705f66e90d232",
+      "chars": 7849,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/nodes/nodes.go#coerceInt",
+      "name": "coerceInt",
+      "kind": "function",
+      "path": "internal/nodes/nodes.go",
+      "span": "L232-L242",
+      "signature": "func coerceInt(v any) int",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "2c1e354e62883e90dad209d43d079937b041669e5ddbbee598133810a463245e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/nodes/nodes.go#coerceObject",
+      "name": "coerceObject",
+      "kind": "function",
+      "path": "internal/nodes/nodes.go",
+      "span": "L248-L261",
+      "signature": "func coerceObject(v any) map[string]any",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "1829b44c1440932b8f75c671e60049838586b06ccc0628446b54985b342eb8ec",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/nodes/nodes.go#Delegate",
+      "name": "Delegate",
+      "kind": "function",
+      "path": "internal/nodes/nodes.go",
+      "span": "L30-L56",
+      "signature": "func Delegate(name, message string, schema *jsonschema.Schema, interruptPrefix string) workflow.Node",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d878f7d6d480fcea08dfde1507a47bc18125d53ecfb82c180cbb827c182f3485",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/nodes/nodes.go#Exec",
+      "name": "Exec",
+      "kind": "function",
+      "path": "internal/nodes/nodes.go",
+      "span": "L188-L218",
+      "signature": "func Exec(name, binary string, args []string, timeout time.Duration) workflow.Node",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9b2e7a064de84f19760c295688011df63b89e6d6f8c4758212e0a4e10cb71218",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/nodes/nodes.go#Finish",
+      "name": "Finish",
+      "kind": "function",
+      "path": "internal/nodes/nodes.go",
+      "span": "L223-L228",
+      "signature": "func Finish(name string) workflow.Node",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ba0e295f76c87e0604e2cbea9a126847bea22f767fad603a34188516db7075de",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/nodes/nodes.go#Gate",
+      "name": "Gate",
+      "kind": "function",
+      "path": "internal/nodes/nodes.go",
+      "span": "L149-L175",
+      "signature": "func Gate(name string, rules []GateRuleFn) workflow.Node",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "4f6b9e59848486d614a95218e74d5d05eb84891acf55ac0416f3d5f98fc46361",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/nodes/nodes.go#GateRuleFn",
+      "name": "GateRuleFn",
+      "kind": "struct",
+      "path": "internal/nodes/nodes.go",
+      "span": "L180-L184",
+      "signature": "GateRuleFn",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "03a59b2452f10551d2e8fb4e118d5319a13111ccf10733c3144ed417802b4289",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/nodes/nodes.go#Shell",
+      "name": "Shell",
+      "kind": "function",
+      "path": "internal/nodes/nodes.go",
+      "span": "L74-L143",
+      "signature": "func Shell(name, command string, timeout time.Duration, maxAttempts int) workflow.Node",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "beafcae5948dca271a5a2fd9bfa29bcebfdf238a289f3631318f4e404e7b1237",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/nodes/nodes.go#ShellResult",
+      "name": "ShellResult",
+      "kind": "struct",
+      "path": "internal/nodes/nodes.go",
+      "span": "L59-L64",
+      "signature": "ShellResult",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "cdbc8043ef243a6fe9cf2f15a662a8325814ec8fe85bc7786c3ab0dac5425a43",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "internal/version/version.go",
+      "name": "version.go",
+      "kind": "file",
+      "path": "internal/version/version.go",
+      "span": "L1-L4",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "55f94aa6ab26a207ebf665dbf3ef2286bb8d82976141cfe9f5e7d2b23b458f72",
+      "chars": 41,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "npm/install.js",
+      "name": "install.js",
+      "kind": "file",
+      "path": "npm/install.js",
+      "span": "L1-L91",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "2de8599b3cfef83629cae6215565fcd4b65857269cebcbcf74d6a0fac5f52158",
+      "chars": 3286,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "npm/install.js#fetch",
+      "name": "fetch",
+      "kind": "function",
+      "path": "npm/install.js",
+      "span": "L41-L54",
+      "signature": "function fetch(target, dest)",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "1dda7c5b8d3d2758c76aac1d655fe1722a6d4b95a9167aa278e2a0aeacd314aa",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "npm/install.js#main",
+      "name": "main",
+      "kind": "function",
+      "path": "npm/install.js",
+      "span": "L56-L85",
+      "signature": "async function main()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "22e3cce005ee2dfa52feaabb8f12884b02ca02c5081268067be479ccd915a860",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "cmd/graph/main.go",
+      "target": "cmd/graph/main.go#cmdCheck",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "cmd/graph/main.go#cmdInit",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "cmd/graph/main.go#cmdMCP",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "cmd/graph/main.go#cmdValidate",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "cmd/graph/main.go#main",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "cmd/graph/main.go#usage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "context",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "flag",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "fmt",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "internal/check/check.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "internal/compile/compile.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "internal/engine/engine.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "internal/initcmd/init.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "internal/mcpsrv/server.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "internal/version/version.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "os/signal",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go",
+      "target": "path/filepath",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go#main",
+      "target": "cmd/graph/main.go#cmdCheck",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go#main",
+      "target": "cmd/graph/main.go#cmdInit",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go#main",
+      "target": "cmd/graph/main.go#cmdMCP",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go#main",
+      "target": "cmd/graph/main.go#cmdValidate",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "cmd/graph/main.go#main",
+      "target": "cmd/graph/main.go#usage",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check_test.go",
+      "target": "internal/check/check_test.go#TestCheckDetectsDrift",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check_test.go",
+      "target": "internal/check/check_test.go#TestCheckNoDrift",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check_test.go",
+      "target": "internal/check/check_test.go#writeFile",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check_test.go",
+      "target": "bytes",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check_test.go",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check_test.go",
+      "target": "path/filepath",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check_test.go",
+      "target": "testing",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check_test.go#TestCheckDetectsDrift",
+      "target": "internal/check/check_test.go#writeFile",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check_test.go#TestCheckNoDrift",
+      "target": "internal/check/check_test.go#writeFile",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go",
+      "target": "internal/check/check.go#Compute",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go",
+      "target": "internal/check/check.go#extractShellCommand",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go",
+      "target": "internal/check/check.go#Report",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go",
+      "target": "internal/check/check.go#Run",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go",
+      "target": "fmt",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go",
+      "target": "internal/detect/detect.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go",
+      "target": "io",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go",
+      "target": "path/filepath",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go",
+      "target": "strings",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go#Compute",
+      "target": "internal/check/check.go#extractShellCommand",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/check/check.go#Run",
+      "target": "internal/check/check.go#Compute",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile_test.go",
+      "target": "internal/compile/compile_test.go#TestCompileEdgesRejectsUndefinedNode",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile_test.go",
+      "target": "internal/compile/compile_test.go#TestCompileRejectsBadVersion",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile_test.go",
+      "target": "internal/compile/compile_test.go#TestCompileRejectsUnknownType",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile_test.go",
+      "target": "internal/compile/compile_test.go#TestCompileValid",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile_test.go",
+      "target": "internal/compile/compile_test.go#TestGateEval",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile_test.go",
+      "target": "internal/compile/compile_test.go#TestGateEvalRejectsArithmetic",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile_test.go",
+      "target": "internal/compile/compile_test.go#TestGateEvalRejectsUnknownIdent",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile_test.go",
+      "target": "strings",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile_test.go",
+      "target": "testing",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile_test.go#TestCompileEdgesRejectsUndefinedNode",
+      "target": "internal/compile/compile.go#LoadBytes",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/compile/compile_test.go#TestCompileRejectsBadVersion",
+      "target": "internal/compile/compile.go#LoadBytes",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/compile/compile_test.go#TestCompileRejectsUnknownType",
+      "target": "internal/compile/compile.go#LoadBytes",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/compile/compile_test.go#TestCompileValid",
+      "target": "internal/compile/compile.go#LoadBytes",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/compile/compile_test.go#TestGateEval",
+      "target": "internal/compile/gate.go#evalGate",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/compile/compile_test.go#TestGateEvalRejectsArithmetic",
+      "target": "internal/compile/gate.go#evalGate",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/compile/compile_test.go#TestGateEvalRejectsUnknownIdent",
+      "target": "internal/compile/gate.go#evalGate",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/compile/compile.go#addEdge",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/compile/compile.go#buildEdges",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/compile/compile.go#buildGateRules",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/compile/compile.go#buildNode",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/compile/compile.go#buildNodes",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/compile/compile.go#Compile",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/compile/compile.go#Compiled",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/compile/compile.go#LoadBytes",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/compile/compile.go#LoadFile",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/compile/compile.go#resolveNode",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "encoding/json",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "errors",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "fmt",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "github.com/google/jsonschema-go/jsonschema",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "google.golang.org/adk/v2/workflow",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "gopkg.in/yaml.v3",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "internal/nodes/nodes.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go",
+      "target": "time",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go#addEdge",
+      "target": "internal/compile/compile.go#resolveNode",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go#buildEdges",
+      "target": "internal/compile/compile.go#addEdge",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go#buildGateRules",
+      "target": "internal/compile/gate.go#evalGate",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/compile/compile.go#buildNode",
+      "target": "internal/compile/compile.go#buildGateRules",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go#buildNodes",
+      "target": "internal/compile/compile.go#buildNode",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go#Compile",
+      "target": "internal/compile/compile.go#buildEdges",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go#Compile",
+      "target": "internal/compile/compile.go#buildNodes",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go#LoadBytes",
+      "target": "internal/compile/compile.go#Compile",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/compile.go#LoadFile",
+      "target": "internal/compile/loadfile.go#loadFile",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#compare",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#evalGate",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.consume",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.consumeIdent",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.maybeCompare",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.parseExpr",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.parseIdent",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.parseList",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.parseNumber",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.parsePrimary",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.parseString",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.parseTerm",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#gateParser.tryLiteral",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#inOp",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#lengthOf",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "internal/compile/gate.go#toFloat",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "errors",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "fmt",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "strconv",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go",
+      "target": "strings",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#compare",
+      "target": "internal/compile/gate.go#toFloat",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#evalGate",
+      "target": "internal/compile/gate.go#gateParser.parseExpr",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#evalGate",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.consume",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.consumeIdent",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.maybeCompare",
+      "target": "internal/compile/gate.go#compare",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.maybeCompare",
+      "target": "internal/compile/gate.go#gateParser.consume",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.maybeCompare",
+      "target": "internal/compile/gate.go#gateParser.consumeIdent",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.maybeCompare",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.maybeCompare",
+      "target": "internal/compile/gate.go#gateParser.tryLiteral",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.maybeCompare",
+      "target": "internal/compile/gate.go#inOp",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parseExpr",
+      "target": "internal/compile/gate.go#gateParser.consume",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parseExpr",
+      "target": "internal/compile/gate.go#gateParser.parseTerm",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parseExpr",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parseIdent",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parseList",
+      "target": "internal/compile/gate.go#gateParser.consume",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parseList",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parseList",
+      "target": "internal/compile/gate.go#gateParser.tryLiteral",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parsePrimary",
+      "target": "internal/compile/gate.go#gateParser.consume",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parsePrimary",
+      "target": "internal/compile/gate.go#gateParser.consumeIdent",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parsePrimary",
+      "target": "internal/compile/gate.go#gateParser.maybeCompare",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parsePrimary",
+      "target": "internal/compile/gate.go#gateParser.parseExpr",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parsePrimary",
+      "target": "internal/compile/gate.go#gateParser.parseIdent",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parsePrimary",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parsePrimary",
+      "target": "internal/compile/gate.go#gateParser.tryLiteral",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parsePrimary",
+      "target": "internal/compile/gate.go#lengthOf",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parseTerm",
+      "target": "internal/compile/gate.go#gateParser.consume",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parseTerm",
+      "target": "internal/compile/gate.go#gateParser.parsePrimary",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.parseTerm",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.tryLiteral",
+      "target": "internal/compile/gate.go#gateParser.consumeIdent",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.tryLiteral",
+      "target": "internal/compile/gate.go#gateParser.parseList",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.tryLiteral",
+      "target": "internal/compile/gate.go#gateParser.parseNumber",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.tryLiteral",
+      "target": "internal/compile/gate.go#gateParser.parseString",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#gateParser.tryLiteral",
+      "target": "internal/compile/gate.go#gateParser.skipWS",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/gate.go#inOp",
+      "target": "internal/compile/gate.go#compare",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/loadfile.go",
+      "target": "internal/compile/loadfile.go#loadFile",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/loadfile.go",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/loadfile.go#loadFile",
+      "target": "internal/compile/compile.go#LoadBytes",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/compile/types.go",
+      "target": "internal/compile/types.go#EdgeSpec",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/types.go",
+      "target": "internal/compile/types.go#GateRule",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/types.go",
+      "target": "internal/compile/types.go#NodeSpec",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/compile/types.go",
+      "target": "internal/compile/types.go#Plan",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectCIRuns",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectDotnetTest",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectElixir",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectGoTestCommand",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectGradleWrapper",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectMakeTest",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectMavenNoWrapper",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectMavenWrapper",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectNoInference",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectPnpm",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestDetectRubyGemfile",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "internal/detect/detect_test.go#TestRequiredBinary",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "path/filepath",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go",
+      "target": "testing",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectCIRuns",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectDotnetTest",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectElixir",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectGoTestCommand",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectGradleWrapper",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectMakeTest",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectMavenNoWrapper",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectMavenWrapper",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectNoInference",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectPnpm",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestDetectRubyGemfile",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect_test.go#TestRequiredBinary",
+      "target": "internal/detect/detect.go#RequiredBinary",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#CIRun",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#detectCIRuns",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#detectGradle",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#detectMaven",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#detectTestCommand",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#exists",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#Facts",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#hasDotnetProject",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#hasMakeTarget",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#hasNpmTest",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#isDir",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#needsSecrets",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#nodeRunner",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#parseWorkflowRuns",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#Repo",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "internal/detect/detect.go#RequiredBinary",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "gopkg.in/yaml.v3",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "path/filepath",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go",
+      "target": "strings",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectCIRuns",
+      "target": "internal/detect/detect.go#parseWorkflowRuns",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectGradle",
+      "target": "internal/detect/detect.go#exists",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectMaven",
+      "target": "internal/detect/detect.go#exists",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectTestCommand",
+      "target": "internal/detect/detect.go#detectGradle",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectTestCommand",
+      "target": "internal/detect/detect.go#detectMaven",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectTestCommand",
+      "target": "internal/detect/detect.go#exists",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectTestCommand",
+      "target": "internal/detect/detect.go#hasDotnetProject",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectTestCommand",
+      "target": "internal/detect/detect.go#hasMakeTarget",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectTestCommand",
+      "target": "internal/detect/detect.go#hasNpmTest",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectTestCommand",
+      "target": "internal/detect/detect.go#isDir",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#detectTestCommand",
+      "target": "internal/detect/detect.go#nodeRunner",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#nodeRunner",
+      "target": "internal/detect/detect.go#exists",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#parseWorkflowRuns",
+      "target": "internal/detect/detect.go#needsSecrets",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#Repo",
+      "target": "internal/detect/detect.go#detectCIRuns",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/detect/detect.go#Repo",
+      "target": "internal/detect/detect.go#detectTestCommand",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine_test.go",
+      "target": "internal/engine/engine_test.go#TestStartPausesThenSubmitCompletes",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine_test.go",
+      "target": "internal/engine/engine_test.go#TestSubmitInvalidSchemaReturnsRejected",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine_test.go",
+      "target": "context",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine_test.go",
+      "target": "internal/compile/compile.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine_test.go",
+      "target": "internal/engine/engine.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine_test.go",
+      "target": "testing",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine_test.go",
+      "target": "time",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#Engine",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#Engine.Close",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#Engine.consume",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#Engine.SessionEvents",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#Engine.Start",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#Engine.Status",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#Engine.Submit",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#New",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#Result",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#schemaAsMap",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#sessionState",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "internal/engine/engine.go#TraceEntry",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "context",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "encoding/json",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "errors",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "fmt",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "github.com/google/uuid",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "google.golang.org/adk/v2/agent",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "google.golang.org/adk/v2/agent/workflowagent",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "google.golang.org/adk/v2/runner",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "google.golang.org/adk/v2/session",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "google.golang.org/adk/v2/workflow",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "google.golang.org/genai",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "sync",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go",
+      "target": "time",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go#Engine.consume",
+      "target": "internal/engine/engine.go#schemaAsMap",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go#Engine.Start",
+      "target": "internal/engine/engine.go#Engine.consume",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go#Engine.Submit",
+      "target": "internal/engine/engine.go#Engine.consume",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/engine.go#New",
+      "target": "internal/engine/store.go#OpenStore",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "internal/engine/store.go#initSchema",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "internal/engine/store.go#OpenStore",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "internal/engine/store.go#SessionEnvelope",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "internal/engine/store.go#Store",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "internal/engine/store.go#Store.AppendEvent",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "internal/engine/store.go#Store.Close",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "internal/engine/store.go#Store.GetSession",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "internal/engine/store.go#Store.LoadEvents",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "internal/engine/store.go#Store.SaveSession",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "internal/engine/store.go#Store.UpdateSession",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "context",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "database/sql",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "encoding/json",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "errors",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "fmt",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "google.golang.org/adk/v2/session",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "modernc.org/sqlite",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "path/filepath",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go",
+      "target": "time",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/engine/store.go#OpenStore",
+      "target": "internal/engine/store.go#initSchema",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#Action",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#Action.apply",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#bytesEqual",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#ensureBinaryOnPath",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#ensureVerifyToolInstalled",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#fillWorkflowTemplate",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#hasGitignoreLine",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#isTTY",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#mergeMCP",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#Options",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#planFile",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#planGitignore",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#planMCP",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#renderPlan",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/initcmd/init.go#Run",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "embed",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "encoding/json",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "errors",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "fmt",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "internal/detect/detect.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "io",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "os/exec",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "path/filepath",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go",
+      "target": "strings",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#planFile",
+      "target": "internal/initcmd/init.go#bytesEqual",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#planGitignore",
+      "target": "internal/initcmd/init.go#hasGitignoreLine",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#planMCP",
+      "target": "internal/initcmd/init.go#bytesEqual",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#planMCP",
+      "target": "internal/initcmd/init.go#mergeMCP",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#Run",
+      "target": "internal/initcmd/init.go#ensureBinaryOnPath",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#Run",
+      "target": "internal/initcmd/init.go#ensureVerifyToolInstalled",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#Run",
+      "target": "internal/initcmd/init.go#fillWorkflowTemplate",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#Run",
+      "target": "internal/initcmd/init.go#isTTY",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#Run",
+      "target": "internal/initcmd/init.go#planFile",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#Run",
+      "target": "internal/initcmd/init.go#planGitignore",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#Run",
+      "target": "internal/initcmd/init.go#planMCP",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/initcmd/init.go#Run",
+      "target": "internal/initcmd/init.go#renderPlan",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go",
+      "target": "internal/mcpsrv/server_test.go#call",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go",
+      "target": "internal/mcpsrv/server_test.go#TestMCPStartSubmitRoundTrip",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go",
+      "target": "context",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go",
+      "target": "encoding/json",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go",
+      "target": "github.com/modelcontextprotocol/go-sdk/mcp",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go",
+      "target": "internal/compile/compile.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go",
+      "target": "internal/engine/engine.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go",
+      "target": "internal/mcpsrv/server.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go",
+      "target": "testing",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go",
+      "target": "time",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server_test.go#TestMCPStartSubmitRoundTrip",
+      "target": "internal/mcpsrv/server_test.go#call",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "internal/mcpsrv/server.go#Build",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "internal/mcpsrv/server.go#Serve",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "internal/mcpsrv/server.go#StartArgs",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "internal/mcpsrv/server.go#StatusArgs",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "internal/mcpsrv/server.go#SubmitArgs",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "context",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "fmt",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "github.com/modelcontextprotocol/go-sdk/mcp",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "internal/engine/engine.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "internal/version/version.go",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "log/slog",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/mcpsrv/server.go#Serve",
+      "target": "internal/mcpsrv/server.go#Build",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "internal/nodes/nodes.go#coerceInt",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "internal/nodes/nodes.go#coerceObject",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "internal/nodes/nodes.go#Delegate",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "internal/nodes/nodes.go#Exec",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "internal/nodes/nodes.go#Finish",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "internal/nodes/nodes.go#Gate",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "internal/nodes/nodes.go#GateRuleFn",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "internal/nodes/nodes.go#Shell",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "internal/nodes/nodes.go#ShellResult",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "bytes",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "context",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "encoding/json",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "fmt",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "github.com/google/jsonschema-go/jsonschema",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "github.com/google/uuid",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "google.golang.org/adk/v2/agent",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "google.golang.org/adk/v2/session",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "google.golang.org/adk/v2/workflow",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "os/exec",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go",
+      "target": "time",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go#Gate",
+      "target": "internal/nodes/nodes.go#coerceObject",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "internal/nodes/nodes.go#Shell",
+      "target": "internal/nodes/nodes.go#coerceInt",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "npm/install.js",
+      "target": "npm/install.js#main",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "npm/install.js",
+      "target": "npm/install.js#fetch",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "npm/install.js",
+      "target": "npm/install.js#main",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "npm/install.js#fetch",
+      "target": "npm/install.js#fetch",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "npm/install.js#main",
+      "target": "npm/install.js#fetch",
+      "relation": "calls",
+      "confidence": "extracted"
+    }
+  ]
+}
